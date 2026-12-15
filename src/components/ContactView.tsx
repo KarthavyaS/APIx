@@ -80,8 +80,18 @@ export const ContactView: React.FC<ContactViewProps> = ({ language = 'en' }) => 
             <div className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
               <strong className="block text-slate-900 dark:text-white">National Statistical Office (NSO)</strong>
               Price Statistics Division (PSD)<br />
-              Sardar Patel Bhawan, Sansad Marg<br />
-              New Delhi – 110001, Republic of India
+              <a
+                href="https://maps.google.com/maps?aep=154&aioh=3&udm=50&client=firefox-b-d&mstk=AUtExfA501q07qkHWnFhkQhieH7hIrZyxihRcGMw0TPAJS_264gxOXj3bbfqrOXmtdckVr4eVXIwGwCRe2MZCyAyJL4jXmpw6F7Kw5ITyfA-b-aFnAWboCEiy0KXsP7ENFleo_EOwvQlW33oA2qBEnpi37QzYlQ89kUyD66UKqwL7EYWmoCuCE-VSpkTMUAj3cModhwXAzHLe2sEcV6r5r-bKdZXm0grFw&hl=en&pvq=Cg0vZy8xMXBmMmt5bWcwShdpcyB0aGlzIGFkZHJlc3MgY29ycmVjdGJ4EnYSdAocS2h1cnNoaWQgTGFsIEJoYXdhbiBleHRlcmlvcgoaZ292ZXJubWVudCBvZmZpY2UgZW50cmFuY2UKE0phbnBhdGggc3RyZWV0IHZpZXcKDnJlY2VwdGlvbiBkZXNrChNkaXJlY3Rpb25hbCBzaWduYWdlgAECkAEC&fvr=1&vet=10CAAQoqAOahcKEwjAw-u3ztSYAxUAAAAAHQAAAAAQBw..i&cs=1&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x390ce39b1bebe72d:0xb2849cd1d26eb0d"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-indigo-600 dark:text-indigo-400 hover:underline inline-flex items-start gap-1 mt-0.5"
+              >
+                <span>
+                  Khurshid Lal Bhawan, Janpath<br />
+                  New Delhi – 110001, Republic of India
+                </span>
+                <ExternalLink className="w-3 h-3 shrink-0 mt-0.5" />
+              </a>
             </div>
           </div>
 
@@ -94,11 +104,11 @@ export const ContactView: React.FC<ContactViewProps> = ({ language = 'en' }) => 
             <div className="text-xs text-slate-700 dark:text-slate-300 space-y-1">
               <div>
                 <span className="text-[10px] text-slate-500 dark:text-slate-400 block uppercase font-bold">CPI & Airfare Data:</span>
-                <a href="mailto:cpi-nso@mospi.gov.in" className="text-indigo-600 dark:text-indigo-400 hover:underline font-mono">cpi-nso@mospi.gov.in</a>
+                <a href="mailto:jd-psd.nso@mospi.gov.in" className="text-indigo-600 dark:text-indigo-400 hover:underline font-mono">jd-psd.nso@mospi.gov.in</a>
               </div>
               <div>
                 <span className="text-[10px] text-slate-500 dark:text-slate-400 block uppercase font-bold">Public Statistics Cell:</span>
-                <a href="mailto:apix-support@mospi.gov.in" className="text-indigo-600 dark:text-indigo-400 hover:underline font-mono">apix-support@mospi.gov.in</a>
+                <a href="mailto: webunit.diid@mospi.gov.in or adg.diid@mospi.gov.in" className="text-indigo-600 dark:text-indigo-400 hover:underline font-mono">webunit.diid@mospi.gov.in or adg.diid@mospi.gov.in</a>
               </div>
             </div>
           </div>
@@ -112,7 +122,7 @@ export const ContactView: React.FC<ContactViewProps> = ({ language = 'en' }) => 
             <div className="text-xs text-slate-700 dark:text-slate-300 space-y-1">
               <div>
                 <span className="text-[10px] text-slate-500 dark:text-slate-400 block uppercase font-bold">MoSPI EPABX:</span>
-                <span className="font-mono text-slate-800 dark:text-slate-200">+91 (11) 2374 2100</span>
+                <span className="font-mono text-slate-800 dark:text-slate-200">011-26194203</span>
               </div>
               <div>
                 <span className="text-[10px] text-slate-500 dark:text-slate-400 block uppercase font-bold">National Consumer Helpline:</span>
